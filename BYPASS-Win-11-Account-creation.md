@@ -1,11 +1,11 @@
 In the start of a win 11 install, first press
 
-'''bash
+```bash
 Shift + F10
-'''
+```
 
 then type in:
 
-'''bash
+```bash
 start ms-cxh:localonly
-'''
+```
