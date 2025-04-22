@@ -9,3 +9,5 @@ then type in:
 ```bash
 start ms-cxh:localonly
 ```
+
+then it brings you to the local account creation menu!
